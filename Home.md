@@ -5,8 +5,8 @@ The objective of this assignment is to develop a predictive model to accurately 
 Dataset: TelcoDataset
 
 Metadata:
-	**customerID **- Customer ID
-	**gender **- Whether the customer is a male or a female
+	**customerID ** - Customer ID
+	**gender ** - Whether the customer is a male or a female
 	**SeniorCitizen** - Whether the customer is a senior citizen or not (1, 0)
 	**Partner** - Whether the customer has a partner or not (Yes, No)
 	**Dependents **- Whether the customer has dependents or not (Yes, No)
