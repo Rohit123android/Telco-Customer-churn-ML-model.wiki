@@ -5,4 +5,4 @@ The objective of this assignment is to develop a predictive model to accurately 
 ## Dataset: TelcoDataset
 
 
-#used Google collab for implementation.
+IDE :- used Google collab for implementation.
