@@ -6,7 +6,7 @@ The objective of this assignment is to develop a predictive model to accurately 
 
 ## Metadata:
 
-	**customerID**  - Customer ID
+	### **customerID**- Customer ID
 
 	**gender** - Whether the customer is a male or a female
 
